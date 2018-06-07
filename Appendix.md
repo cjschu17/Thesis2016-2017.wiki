@@ -1,1 +1,1 @@
-Throughout my thesis I make reference to various versions of the Venetus A scholia. More information about the different versions can be found (here)[http://homestarrunner.net]
+Throughout my thesis I make reference to various versions of the Venetus A scholia. More information about the different versions can be found [here][http://homestarrunner.net]
