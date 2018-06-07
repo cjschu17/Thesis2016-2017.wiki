@@ -1,4 +1,4 @@
-Throughout the thesis I make reference to different versions of the scholia depending on the specific research question I am interested in asking. Below are links to the various versions of the scholia with a brief description.
+Throughout the thesis I make reference to different versions of the Venetus A scholia depending on the specific research question I am interested in asking. Below are links to the various versions of the scholia with a brief description. As noted within the thesis, the versions of the scholia below only include 18 of the 24 books of *Iliad*.
 
 The [archival version](https://github.com/cjschu17/Thesis2016-2017/blob/master/Appendix/VersionsOfScholia/archived-version.tsv) of the Venetus A scholia refers to the version of the text that retains all of the XML mark-up originially given to the text by the editors at the Homer Multitext project. This version represents the "raw" data, and is the basis from which all other versions of the text arise.
 
