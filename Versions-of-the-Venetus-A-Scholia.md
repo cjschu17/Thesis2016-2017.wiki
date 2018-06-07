@@ -1,0 +1,5 @@
+Throughout the thesis I make reference to different versions of the scholia depending on the specific research question I am interested in asking. Below are links to the various versions of the scholia with a brief description.
+
+The [archival version](https://github.com/cjschu17/Thesis2016-2017/blob/master/Appendix/VersionsOfScholia/archived-version.tsv) of the Venetus A scholia refers to the version of the text that retains all of the XML mark-up originially given to the text by the editors at the Homer Multitext project. This version represents the "raw" data, and is the basis from which all other versions of the text arise.
+
+The [p-normalized version]() refers to the version of the text which is normalized according to *p*aleographic standards. This is a version of the text which is devoid of the HMT's XML markup; instead it contains a version of the text where a `<choice>` element from the archival edition is reduced to a single word. So for example, HMT editing protocol demands that abbreviations and their expansions be recorded in the archival edition of the scholia by including both words within a `<choice>` element.
